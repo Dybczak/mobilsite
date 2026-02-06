@@ -1,0 +1,104 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/*************** fonts ********************/
+
+@font-face {
+  font-family: "imperial_oneregular";
+  src: url(webfontkit-20260205-155225/imperial_web-webfont.woff2) format(woff2);
+  font-weight: normal;
+  font-style: normal;
+}
+
+/*************** farver *******************/
+
+.color1 {
+  color: #414074;
+}
+
+.color2 {
+  color: #ff9819;
+}
+
+.color3 {
+  color: #ee4036;
+}
+
+.color4 {
+  color: #ffffff;
+}
+
+/******************************************/
+
+body {
+  background-color: #f2a2411d;
+}
+
+h1 {
+  font-family: "imperial_oneregular";
+  font-size: 2.5rem;
+  color: #414074;
+  margin-block: 2rem 1rem;
+  padding: 10px;
+}
+
+h2 {
+  font-family: "Victor Mono", monospace;
+  font-size: 1.7rem;
+  color: #ee4036;
+  margin-block: 1rem;
+  padding: 10px;
+}
+
+h3 {
+  font-family: "Victor Mono", monospace;
+  font-size: 1rem;
+  color: #ff9819;
+  margin-block: 0.5rem;
+  padding: 0px 10px;
+}
+
+p {
+  font-family: "Victor Mono", monospace;
+  /*font-optical-sizing: auto*/
+  font-weight: 100;
+  font-style: normal;
+  margin-block: 0.5rem;
+  padding: 10px;
+  text-wrap: pretty;
+}
+
+.punktliste {
+  font-family: "Victor Mono", monospace;
+  font-weight: 100;
+  font-style: normal;
+  margin-block: 0.5rem;
+  padding: 10px;
+}
+
+.procent {
+  font-weight: bold;
+  padding-left: 10px;
+  padding-top: 2.5px;
+  padding-bottom: 2.5px;
+}
+
+img {
+  margin-block: 0.5rem;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.link {
+  padding-left: 10px;
+}
